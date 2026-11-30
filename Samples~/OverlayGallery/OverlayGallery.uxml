@@ -1,5 +1,5 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
-    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Media/Media.uss" />
+    <ui:Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Media/Media.uss" />
     <ui:Style src="./OverlayGallery.uss" />
     <ui:ScrollView class="overlay-gallery">
         <ui:Label class="overlay-gallery__heading" text="Overlays and media" />

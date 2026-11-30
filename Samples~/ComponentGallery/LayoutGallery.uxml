@@ -1,14 +1,14 @@
 <UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
-    <Template name="Container" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Container.uxml" />
-    <Template name="Row" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Row.uxml" />
-    <Template name="Space" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Space.uxml" />
-    <Template name="Divider" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Divider.uxml" />
-    <Template name="Splitter" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Splitter.uxml" />
-    <Template name="Anchor" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Anchor.uxml" />
-    <Template name="Affix" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Affix.uxml" />
-    <Template name="Backtop" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Backtop.uxml" />
+    <Template name="Container" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Container.uxml" />
+    <Template name="Row" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Row.uxml" />
+    <Template name="Space" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Space.uxml" />
+    <Template name="Divider" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Divider.uxml" />
+    <Template name="Splitter" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Splitter.uxml" />
+    <Template name="Anchor" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Anchor.uxml" />
+    <Template name="Affix" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Affix.uxml" />
+    <Template name="Backtop" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Backtop.uxml" />
     <Style src="./ComponentGallery.uss" />
-    <Style src="/Packages/com.thewintering.element-plus/Runtime/Styles/Layout.uss" />
+    <Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Styles/Layout.uss" />
     <ScrollView class="gallery">
         <Label class="gallery__title" text="Layout and scrolling" />
         <Instance template="Container" />

@@ -1,5 +1,5 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
-    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Collections/Collections.uss" />
+    <ui:Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Collections/Collections.uss" />
     <ui:Style src="./CollectionGallery.uss" />
     <ui:ScrollView class="collection-gallery">
         <ui:Label text="Virtualized table" class="collection-gallery__heading" />

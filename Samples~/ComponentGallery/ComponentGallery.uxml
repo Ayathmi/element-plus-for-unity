@@ -1,8 +1,8 @@
 <UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
-    <Template name="button" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Button.uxml" />
-    <Template name="text" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Text.uxml" />
-    <Template name="tag" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Tag.uxml" />
-    <Style src="/Packages/com.thewintering.element-plus/Runtime/Styles/ElementPlus.uss" />
+    <Template name="button" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Button.uxml" />
+    <Template name="text" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Text.uxml" />
+    <Template name="tag" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Tag.uxml" />
+    <Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Styles/ElementPlus.uss" />
     <Style src="./ComponentGallery.uss" />
 
     <ScrollView class="gallery">

@@ -1,5 +1,5 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
-    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Pickers/Pickers.uss" />
+    <ui:Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Pickers/Pickers.uss" />
     <ui:Style src="./PickerGallery.uss" />
     <ui:ScrollView class="picker-gallery">
         <ui:Label text="Calendar and dates" class="picker-gallery__heading" />

@@ -1,9 +1,9 @@
 <UXML xmlns="UnityEngine.UIElements">
-    <Template name="Select" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Select.uxml" />
-    <Template name="SelectV2" src="/Packages/com.thewintering.element-plus/Runtime/UXML/SelectV2.uxml" />
-    <Template name="TreeSelect" src="/Packages/com.thewintering.element-plus/Runtime/UXML/TreeSelect.uxml" />
-    <Template name="Cascader" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Cascader.uxml" />
-    <Template name="CascaderPanel" src="/Packages/com.thewintering.element-plus/Runtime/UXML/CascaderPanel.uxml" />
+    <Template name="Select" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Select.uxml" />
+    <Template name="SelectV2" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/SelectV2.uxml" />
+    <Template name="TreeSelect" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/TreeSelect.uxml" />
+    <Template name="Cascader" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Cascader.uxml" />
+    <Template name="CascaderPanel" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/CascaderPanel.uxml" />
     <Style src="./ComponentGallery.uss" />
     <ScrollView class="gallery">
         <Label class="gallery__title" text="Selection views" />

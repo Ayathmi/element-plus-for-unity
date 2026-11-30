@@ -1,15 +1,15 @@
 <UXML xmlns="UnityEngine.UIElements">
-    <Template name="Form" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Form.uxml" />
-    <Template name="InputOtp" src="/Packages/com.thewintering.element-plus/Runtime/UXML/InputOtp.uxml" />
-    <Template name="InputTag" src="/Packages/com.thewintering.element-plus/Runtime/UXML/InputTag.uxml" />
-    <Template name="Autocomplete" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Autocomplete.uxml" />
-    <Template name="Mention" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Mention.uxml" />
-    <Template name="CheckboxGroup" src="/Packages/com.thewintering.element-plus/Runtime/UXML/CheckboxGroup.uxml" />
-    <Template name="RadioGroup" src="/Packages/com.thewintering.element-plus/Runtime/UXML/RadioGroup.uxml" />
-    <Template name="Switch" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Switch.uxml" />
-    <Template name="Slider" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Slider.uxml" />
-    <Template name="Rate" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Rate.uxml" />
-    <Template name="ConfigProvider" src="/Packages/com.thewintering.element-plus/Runtime/UXML/ConfigProvider.uxml" />
+    <Template name="Form" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Form.uxml" />
+    <Template name="InputOtp" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/InputOtp.uxml" />
+    <Template name="InputTag" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/InputTag.uxml" />
+    <Template name="Autocomplete" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Autocomplete.uxml" />
+    <Template name="Mention" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Mention.uxml" />
+    <Template name="CheckboxGroup" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/CheckboxGroup.uxml" />
+    <Template name="RadioGroup" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/RadioGroup.uxml" />
+    <Template name="Switch" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Switch.uxml" />
+    <Template name="Slider" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Slider.uxml" />
+    <Template name="Rate" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Rate.uxml" />
+    <Template name="ConfigProvider" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/ConfigProvider.uxml" />
     <Style src="./ComponentGallery.uss" />
     <ScrollView class="gallery">
         <Label class="gallery__title" text="Forms and input" />

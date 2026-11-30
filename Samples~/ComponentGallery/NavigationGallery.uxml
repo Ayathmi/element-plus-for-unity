@@ -1,12 +1,12 @@
 <UXML xmlns="UnityEngine.UIElements">
-    <Template name="Breadcrumb" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Breadcrumb.uxml" />
-    <Template name="PageHeader" src="/Packages/com.thewintering.element-plus/Runtime/UXML/PageHeader.uxml" />
-    <Template name="Menu" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Menu.uxml" />
-    <Template name="Dropdown" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Dropdown.uxml" />
-    <Template name="Tabs" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Tabs.uxml" />
-    <Template name="Steps" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Steps.uxml" />
-    <Template name="Pagination" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Pagination.uxml" />
-    <Template name="Segmented" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Segmented.uxml" />
+    <Template name="Breadcrumb" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Breadcrumb.uxml" />
+    <Template name="PageHeader" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/PageHeader.uxml" />
+    <Template name="Menu" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Menu.uxml" />
+    <Template name="Dropdown" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Dropdown.uxml" />
+    <Template name="Tabs" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Tabs.uxml" />
+    <Template name="Steps" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Steps.uxml" />
+    <Template name="Pagination" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Pagination.uxml" />
+    <Template name="Segmented" src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/UXML/Segmented.uxml" />
     <Style src="./ComponentGallery.uss" />
     <ScrollView class="gallery">
         <Label class="gallery__title" text="Navigation" />

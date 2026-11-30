@@ -1,10 +1,18 @@
 {
-  "name": "com.thewintering.element-plus",
+  "name": "com.ayathmi.elements-plus-for-unity",
   "version": "0.1.0-preview.2",
   "displayName": "Element Plus for Unity",
   "description": "A native UI Toolkit port of the Element Plus component library.",
   "unity": "7000.0",
+  "documentationUrl": "https://github.com/Ayathmi/element-plus-for-unity/blob/main/README.md",
+  "licensesUrl": "https://github.com/Ayathmi/element-plus-for-unity/blob/main/LICENSE.md",
+  "author": {
+    "name": "ayathmi"
+  },
   "license": "MIT",
+  "dependencies": {
+    "com.unity.modules.uielements": "1.0.0"
+  },
   "samples": [
     {
       "displayName": "Component Gallery",

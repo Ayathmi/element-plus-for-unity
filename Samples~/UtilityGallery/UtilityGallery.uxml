@@ -1,6 +1,6 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
-    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Styles/ElementPlus.uss" />
-    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Utilities/Utilities.uss" />
+    <ui:Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Styles/ElementPlus.uss" />
+    <ui:Style src="/Packages/com.ayathmi.elements-plus-for-unity/Runtime/Utilities/Utilities.uss" />
     <ui:Style src="./UtilityGallery.uss" />
     <ui:VisualElement class="utility-gallery">
         <ui:Label text="Tour and watermark" class="utility-gallery__heading" />
