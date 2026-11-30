@@ -1,0 +1,11 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElSplitter name="splitter" style="min-height: 68px;">
+        <el:ElSplitterPanel minimum-size="66">
+          <el:ElText text="Drag the grip" />
+        </el:ElSplitterPanel>
+        <el:ElSplitterPanel minimum-size="66">
+          <el:ElText text="Resizable pane" />
+        </el:ElSplitterPanel>
+      </el:ElSplitter>
+</UXML>

@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElCard name="card" header="Card">
+        <el:ElText text="Card content" />
+      </el:ElCard>
+</UXML>

@@ -1,0 +1,39 @@
+<UXML xmlns="UnityEngine.UIElements">
+    <Template name="Form" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Form.uxml" />
+    <Template name="InputOtp" src="/Packages/com.thewintering.element-plus/Runtime/UXML/InputOtp.uxml" />
+    <Template name="InputTag" src="/Packages/com.thewintering.element-plus/Runtime/UXML/InputTag.uxml" />
+    <Template name="Autocomplete" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Autocomplete.uxml" />
+    <Template name="Mention" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Mention.uxml" />
+    <Template name="CheckboxGroup" src="/Packages/com.thewintering.element-plus/Runtime/UXML/CheckboxGroup.uxml" />
+    <Template name="RadioGroup" src="/Packages/com.thewintering.element-plus/Runtime/UXML/RadioGroup.uxml" />
+    <Template name="Switch" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Switch.uxml" />
+    <Template name="Slider" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Slider.uxml" />
+    <Template name="Rate" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Rate.uxml" />
+    <Template name="ConfigProvider" src="/Packages/com.thewintering.element-plus/Runtime/UXML/ConfigProvider.uxml" />
+    <Style src="./ComponentGallery.uss" />
+    <ScrollView class="gallery">
+        <Label class="gallery__title" text="Forms and input" />
+        <Label class="gallery__heading" text="Form" />
+        <Instance template="Form" />
+        <Label class="gallery__heading" text="InputOtp" />
+        <Instance template="InputOtp" />
+        <Label class="gallery__heading" text="InputTag" />
+        <Instance template="InputTag" />
+        <Label class="gallery__heading" text="Autocomplete" />
+        <Instance template="Autocomplete" />
+        <Label class="gallery__heading" text="Mention" />
+        <Instance template="Mention" />
+        <Label class="gallery__heading" text="CheckboxGroup" />
+        <Instance template="CheckboxGroup" />
+        <Label class="gallery__heading" text="RadioGroup" />
+        <Instance template="RadioGroup" />
+        <Label class="gallery__heading" text="Switch" />
+        <Instance template="Switch" />
+        <Label class="gallery__heading" text="Slider" />
+        <Instance template="Slider" />
+        <Label class="gallery__heading" text="Rate" />
+        <Instance template="Rate" />
+        <Label class="gallery__heading" text="ConfigProvider" />
+        <Instance template="ConfigProvider" />
+    </ScrollView>
+</UXML>

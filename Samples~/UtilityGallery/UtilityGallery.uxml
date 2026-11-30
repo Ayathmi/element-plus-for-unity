@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Styles/ElementPlus.uss" />
+    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Utilities/Utilities.uss" />
+    <ui:Style src="./UtilityGallery.uss" />
+    <ui:VisualElement class="utility-gallery">
+        <ui:Label text="Tour and watermark" class="utility-gallery__heading" />
+        <el:ElWatermark name="gallery-watermark" text="Element Plus&#10;UI Toolkit" tile-width="144" gap-x="48" gap-y="36">
+            <ui:VisualElement class="utility-gallery__content">
+                <el:ElButton name="guide-first" text="Edit details" tone="Primary" />
+                <el:ElButton name="guide-second" text="Review" />
+            </ui:VisualElement>
+        </el:ElWatermark>
+        <el:ElTour name="gallery-tour" open="true">
+            <el:ElTourStep target="guide-first" title="Edit details" description="Open the first control to change its details." />
+            <el:ElTourStep target="guide-second" title="Review" description="Review the edited values before finishing." placement="RightStart" primary="Enabled" />
+            <el:ElTourStep title="Tour complete" description="The repeated watermark leaves both controls interactive." />
+        </el:ElTour>
+        <ui:Label text="Accordion" class="utility-gallery__heading" />
+        <el:ElCollapse accordion="true">
+            <el:ElCollapseItem item-id="details" title="Details" expanded="true"><ui:Label text="One panel can be open at a time." /></el:ElCollapseItem>
+            <el:ElCollapseItem item-id="review" title="Review"><ui:Label text="Select the heading to reveal its content." /></el:ElCollapseItem>
+        </el:ElCollapse>
+        <ui:Label text="Carousel" class="utility-gallery__heading" />
+        <el:ElCarousel name="gallery-carousel" autoplay="false" arrow="Always" indicator-position="Outside" height="170" card="true">
+            <el:ElCarouselItem item-id="one" label="1" class="utility-gallery__slide utility-gallery__slide--one"><ui:Label text="First slide" /></el:ElCarouselItem>
+            <el:ElCarouselItem item-id="two" label="2" class="utility-gallery__slide utility-gallery__slide--two"><ui:Label text="Second slide" /></el:ElCarouselItem>
+            <el:ElCarouselItem item-id="three" label="3" class="utility-gallery__slide utility-gallery__slide--one"><ui:Label text="Third slide" /></el:ElCarouselItem>
+        </el:ElCarousel>
+    </ui:VisualElement>
+</ui:UXML>

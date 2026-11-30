@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Overlays.uss" />
+    <el:ElNotification name="control" title="Work completed" message="The changes are ready." duration="0" />
+</ui:UXML>

@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Overlays.uss" />
+    <el:ElButton name="popper-anchor" text="Open anchored content" />
+    <el:ElPopper name="control" anchor-name="popper-anchor" trigger="Click">
+        <ui:Label text="Anchored content" />
+    </el:ElPopper>
+</ui:UXML>

@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Pickers/Pickers.uss" />
+    <ui:Style src="./PickerGallery.uss" />
+    <ui:ScrollView class="picker-gallery">
+        <ui:Label text="Calendar and dates" class="picker-gallery__heading" />
+        <el:ElCalendar navigation="Select" show-week-number="true" />
+        <el:ElDatePicker label="Date" />
+        <el:ElDatePicker label="Date and time" selection-mode="DateTime" />
+        <el:ElDatePicker label="Date range" selection-mode="DateRange" />
+        <el:ElDatePickerPanel selection-mode="Quarters" />
+        <ui:Label text="Time" class="picker-gallery__heading" />
+        <el:ElTimePicker label="Time range" range="true" />
+        <el:ElTimeSelect label="Available time" start="08:00" end="17:45" step="00:30" include-end="true" />
+        <ui:Label text="Color" class="picker-gallery__heading" />
+        <el:ElColorPicker label="Color" show-alpha="true" color-format="Hex8" />
+        <el:ElColorPickerPanel show-alpha="true" color-format="Hsl" />
+    </ui:ScrollView>
+</ui:UXML>

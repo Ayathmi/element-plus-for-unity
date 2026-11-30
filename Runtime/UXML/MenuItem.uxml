@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElMenuItem name="menu-item" text="Overview" key="overview" />
+</UXML>

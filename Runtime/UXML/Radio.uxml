@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElRadio name="radio" text="First option" option-value="first" />
+</UXML>

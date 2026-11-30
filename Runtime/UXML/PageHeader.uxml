@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElPageHeader name="page-header" title="Components">
+        <el:ElTag text="Library" />
+      </el:ElPageHeader>
+</UXML>

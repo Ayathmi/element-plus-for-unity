@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElAlert name="alert" title="Work ready" description="You can close this alert." tone="Success" />
+</UXML>

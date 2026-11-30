@@ -1,0 +1,9 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElDropdown name="dropdown" text="Actions">
+        <el:ElDropdownMenu>
+          <el:ElDropdownItem text="Rename" command="rename" />
+          <el:ElDropdownItem text="Archive" command="archive" divided="true" />
+        </el:ElDropdownMenu>
+      </el:ElDropdown>
+</UXML>

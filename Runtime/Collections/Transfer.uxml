@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Collections.uss" />
+    <el:ElTransfer name="control" />
+</ui:UXML>

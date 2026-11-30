@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElAnchorLink name="anchor-link" text="Details" target-name="details" />
+</UXML>

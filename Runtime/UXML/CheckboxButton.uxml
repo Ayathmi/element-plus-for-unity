@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElCheckboxButton name="checkbox-button" text="Editable" option-value="editable" />
+</UXML>

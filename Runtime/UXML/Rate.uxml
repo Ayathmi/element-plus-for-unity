@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElRate name="rate" value="3" clearable="true" />
+</UXML>

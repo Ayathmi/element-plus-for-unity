@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Selections.uss" />
+    <el:ElOption name="option" text="Option" option-value="option" />
+</UXML>

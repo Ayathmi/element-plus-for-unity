@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElProgress name="progress" value="60" />
+</UXML>

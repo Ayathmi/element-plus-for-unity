@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Overlays.uss" />
+    <el:ElLoading name="control" text="Loading" />
+</ui:UXML>

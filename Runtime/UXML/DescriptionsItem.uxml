@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElDescriptionsItem name="descriptions-item" caption="Name" value="Element Plus for Unity" />
+</UXML>

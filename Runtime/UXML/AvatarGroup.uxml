@@ -1,0 +1,7 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElAvatarGroup name="avatar-group">
+        <el:ElAvatar text="EP" />
+        <el:ElAvatar text="UI" />
+      </el:ElAvatarGroup>
+</UXML>

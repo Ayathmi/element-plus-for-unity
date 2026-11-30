@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Utilities.uss" />
+    <el:ElCollapseTransition name="control"><ui:Label text="Animated content" /></el:ElCollapseTransition>
+</ui:UXML>

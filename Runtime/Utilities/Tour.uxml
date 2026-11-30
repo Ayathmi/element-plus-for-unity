@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="../Styles/ElementPlus.uss" />
+    <ui:Style src="./Utilities.uss" />
+    <el:ElTour name="control" />
+</ui:UXML>

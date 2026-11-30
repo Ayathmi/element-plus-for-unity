@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElSubMenu name="sub-menu" title="Workspace">
+        <el:ElMenuItem text="Settings" key="settings" />
+      </el:ElSubMenu>
+</UXML>

@@ -1,0 +1,30 @@
+<UXML xmlns="UnityEngine.UIElements">
+    <Template name="Breadcrumb" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Breadcrumb.uxml" />
+    <Template name="PageHeader" src="/Packages/com.thewintering.element-plus/Runtime/UXML/PageHeader.uxml" />
+    <Template name="Menu" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Menu.uxml" />
+    <Template name="Dropdown" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Dropdown.uxml" />
+    <Template name="Tabs" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Tabs.uxml" />
+    <Template name="Steps" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Steps.uxml" />
+    <Template name="Pagination" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Pagination.uxml" />
+    <Template name="Segmented" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Segmented.uxml" />
+    <Style src="./ComponentGallery.uss" />
+    <ScrollView class="gallery">
+        <Label class="gallery__title" text="Navigation" />
+        <Label class="gallery__heading" text="Breadcrumb" />
+        <Instance template="Breadcrumb" />
+        <Label class="gallery__heading" text="PageHeader" />
+        <Instance template="PageHeader" />
+        <Label class="gallery__heading" text="Menu" />
+        <Instance template="Menu" />
+        <Label class="gallery__heading" text="Dropdown" />
+        <Instance template="Dropdown" />
+        <Label class="gallery__heading" text="Tabs" />
+        <Instance template="Tabs" />
+        <Label class="gallery__heading" text="Steps" />
+        <Instance template="Steps" />
+        <Label class="gallery__heading" text="Pagination" />
+        <Instance template="Pagination" />
+        <Label class="gallery__heading" text="Segmented" />
+        <Instance template="Segmented" />
+    </ScrollView>
+</UXML>

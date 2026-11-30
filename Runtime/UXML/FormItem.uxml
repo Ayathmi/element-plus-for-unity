@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElFormItem name="form-item" field-name="name" caption="Name" required="true">
+        <el:ElInput hint="Required value" />
+      </el:ElFormItem>
+</UXML>

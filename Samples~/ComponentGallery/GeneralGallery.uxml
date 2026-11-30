@@ -1,0 +1,46 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Template name="ButtonGroup" src="/Packages/com.thewintering.element-plus/Runtime/UXML/ButtonGroup.uxml" />
+    <Template name="Link" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Link.uxml" />
+    <Template name="Icon" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Icon.uxml" />
+    <Template name="CheckTag" src="/Packages/com.thewintering.element-plus/Runtime/UXML/CheckTag.uxml" />
+    <Template name="Alert" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Alert.uxml" />
+    <Template name="Avatar" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Avatar.uxml" />
+    <Template name="AvatarGroup" src="/Packages/com.thewintering.element-plus/Runtime/UXML/AvatarGroup.uxml" />
+    <Template name="Badge" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Badge.uxml" />
+    <Template name="Card" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Card.uxml" />
+    <Template name="Descriptions" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Descriptions.uxml" />
+    <Template name="DescriptionsItem" src="/Packages/com.thewintering.element-plus/Runtime/UXML/DescriptionsItem.uxml" />
+    <Template name="Empty" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Empty.uxml" />
+    <Template name="Result" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Result.uxml" />
+    <Template name="Progress" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Progress.uxml" />
+    <Template name="Skeleton" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Skeleton.uxml" />
+    <Template name="SkeletonItem" src="/Packages/com.thewintering.element-plus/Runtime/UXML/SkeletonItem.uxml" />
+    <Template name="Statistic" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Statistic.uxml" />
+    <Template name="Countdown" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Countdown.uxml" />
+    <Template name="Timeline" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Timeline.uxml" />
+    <Template name="TimelineItem" src="/Packages/com.thewintering.element-plus/Runtime/UXML/TimelineItem.uxml" />
+    <Style src="./ComponentGallery.uss" />
+    <ScrollView class="gallery">
+        <Label class="gallery__title" text="General components" />
+        <Instance template="ButtonGroup" class="gallery__item" />
+        <Instance template="Link" class="gallery__item" />
+        <Instance template="Icon" class="gallery__item" />
+        <Instance template="CheckTag" class="gallery__item" />
+        <Instance template="Alert" class="gallery__item" />
+        <Instance template="Avatar" class="gallery__item" />
+        <Instance template="AvatarGroup" class="gallery__item" />
+        <Instance template="Badge" class="gallery__item" />
+        <Instance template="Card" class="gallery__item" />
+        <Instance template="Descriptions" class="gallery__item" />
+        <Instance template="DescriptionsItem" class="gallery__item" />
+        <Instance template="Empty" class="gallery__item" />
+        <Instance template="Result" class="gallery__item" />
+        <Instance template="Progress" class="gallery__item" />
+        <Instance template="Skeleton" class="gallery__item" />
+        <Instance template="SkeletonItem" class="gallery__item" />
+        <Instance template="Statistic" class="gallery__item" />
+        <Instance template="Countdown" class="gallery__item" />
+        <Instance template="Timeline" class="gallery__item" />
+        <Instance template="TimelineItem" class="gallery__item" />
+    </ScrollView>
+</UXML>

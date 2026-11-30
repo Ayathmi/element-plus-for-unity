@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElInputTag name="input-tag" initial-tags="Alpha,Beta" maximum="4" />
+</UXML>

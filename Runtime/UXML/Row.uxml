@@ -1,0 +1,11 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElRow name="row" gutter="12">
+        <el:ElCol span="8">
+          <el:ElTag text="8 units" />
+        </el:ElCol>
+        <el:ElCol span="16">
+          <el:ElTag text="16 units" />
+        </el:ElCol>
+      </el:ElRow>
+</UXML>

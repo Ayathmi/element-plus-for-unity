@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElSkeleton name="skeleton" rows="3" loading="true">
+        <el:ElText text="Loaded content" />
+      </el:ElSkeleton>
+</UXML>

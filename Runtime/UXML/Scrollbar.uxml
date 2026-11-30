@@ -1,0 +1,8 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElScrollbar name="scrollbar" style="height: 110px;">
+        <el:ElText text="First section" style="height: 94px;" />
+        <el:ElText text="Second section" style="height: 94px;" />
+        <el:ElText text="Third section" style="height: 94px;" />
+      </el:ElScrollbar>
+</UXML>

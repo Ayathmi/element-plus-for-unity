@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Collections/Collections.uss" />
+    <ui:Style src="./CollectionGallery.uss" />
+    <ui:ScrollView class="collection-gallery">
+        <ui:Label text="Virtualized table" class="collection-gallery__heading" />
+        <el:ElAutoResizer style="height: 260px;">
+            <el:ElTableV2 name="catalog" stripe="true" row-height="28" multiple-selection="true">
+                <el:ElTableColumn name="index" field="Id" title="ID" column-width="75" sortable="true" />
+                <el:ElTableColumn name="name" field="Name" title="Name" column-width="220" sortable="true" stretch="true" />
+                <el:ElTableColumn name="amount" field="Amount" title="Amount" sortable="true" />
+            </el:ElTableV2>
+        </el:ElAutoResizer>
+        <ui:Label text="Virtualized tree" class="collection-gallery__heading" />
+        <el:ElTreeV2 name="tree" show-checkbox="true" style="height: 180px;" />
+        <ui:Label text="Transfer" class="collection-gallery__heading" />
+        <el:ElTransfer name="transfer" filterable="true" />
+        <ui:Label text="Paged list" class="collection-gallery__heading" />
+        <el:ElInfiniteScroll name="paginated" style="height: 144px;" />
+    </ui:ScrollView>
+</ui:UXML>

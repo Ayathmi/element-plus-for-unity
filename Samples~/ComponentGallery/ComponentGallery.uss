@@ -1,0 +1,33 @@
+.gallery {
+    flex-grow: 1;
+    padding: 24px;
+    background-color: #ffffff;
+}
+
+.gallery__title {
+    margin: 0 0 16px;
+    color: #303133;
+    font-size: 24px;
+}
+
+.gallery__heading {
+    margin: 8px 0;
+    color: #303133;
+    font-size: 18px;
+}
+
+.gallery__row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.gallery__item {
+    align-self: center;
+    margin: 0 12px 8px 0;
+}
+
+.gallery__truncate {
+    width: 116px;
+}

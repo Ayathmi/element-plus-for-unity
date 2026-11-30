@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElEmpty name="empty" description="No results">
+        <el:ElButton text="Retry" />
+      </el:ElEmpty>
+</UXML>

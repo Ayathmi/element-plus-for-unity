@@ -1,0 +1,8 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElSpace name="space" size="Large" wrap="true">
+        <el:ElTag text="Item A" />
+        <el:ElTag text="Item B" />
+        <el:ElTag text="Item C" />
+      </el:ElSpace>
+</UXML>

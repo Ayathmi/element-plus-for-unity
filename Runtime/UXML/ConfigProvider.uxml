@@ -1,0 +1,7 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElConfigProvider name="config-provider" culture-name="fr-FR" compact="true">
+        <el:ElStatistic title="Local number format" value="1234.5" format="N2" />
+        <el:ElInput hint="Compact input" />
+      </el:ElConfigProvider>
+</UXML>

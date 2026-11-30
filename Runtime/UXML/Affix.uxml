@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElAffix name="affix" offset="4">
+        <el:ElTag text="Sticky content" />
+      </el:ElAffix>
+</UXML>

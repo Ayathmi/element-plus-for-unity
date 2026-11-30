@@ -1,0 +1,53 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Template name="button" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Button.uxml" />
+    <Template name="text" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Text.uxml" />
+    <Template name="tag" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Tag.uxml" />
+    <Style src="/Packages/com.thewintering.element-plus/Runtime/Styles/ElementPlus.uss" />
+    <Style src="./ComponentGallery.uss" />
+
+    <ScrollView class="gallery">
+        <Label class="gallery__title" text="Element Plus for Unity" />
+
+        <Label class="gallery__heading" text="Button" />
+        <VisualElement class="gallery__row">
+            <Instance template="button" class="gallery__item">
+                <AttributeOverrides element-name="button" text="Default" />
+            </Instance>
+            <el:ElButton class="gallery__item" name="primary-button" text="Primary" tone="Primary" />
+            <el:ElButton class="gallery__item" text="Success" tone="Success" />
+            <el:ElButton class="gallery__item" text="Info" tone="Info" />
+            <el:ElButton class="gallery__item" text="Warning" tone="Warning" />
+            <el:ElButton class="gallery__item" text="Danger" tone="Danger" />
+        </VisualElement>
+        <VisualElement class="gallery__row">
+            <el:ElButton class="gallery__item" text="Plain" tone="Primary" appearance="Plain" />
+            <el:ElButton class="gallery__item" text="Text" tone="Primary" appearance="Text" />
+            <el:ElButton class="gallery__item" text="Link" tone="Primary" appearance="Link" />
+            <el:ElButton class="gallery__item" text="Small" size="Small" />
+            <el:ElButton class="gallery__item" text="Large round" size="Large" round="true" />
+            <el:ElButton class="gallery__item" text="Disabled" tone="Primary" disabled="true" />
+        </VisualElement>
+
+        <Label class="gallery__heading" text="Text" />
+        <VisualElement class="gallery__row">
+            <Instance template="text" class="gallery__item">
+                <AttributeOverrides element-name="text" text="Default" />
+            </Instance>
+            <el:ElText class="gallery__item" text="Large primary" tone="Primary" size="Large" />
+            <el:ElText class="gallery__item" text="Small danger" tone="Danger" size="Small" />
+            <el:ElText class="gallery__item gallery__truncate" text="This label truncates on a single line." truncated="true" />
+        </VisualElement>
+
+        <Label class="gallery__heading" text="Tag" />
+        <VisualElement class="gallery__row">
+            <Instance template="tag" class="gallery__item">
+                <AttributeOverrides element-name="tag" text="Primary" />
+            </Instance>
+            <el:ElTag class="gallery__item" text="Success dark" tone="Success" effect="Dark" size="Large" />
+            <el:ElTag class="gallery__item" text="Warning plain" tone="Warning" effect="Plain" size="Small" />
+            <el:ElTag class="gallery__item" name="closable-tag" text="Closable danger" tone="Danger" closable="true" round="true" />
+        </VisualElement>
+
+        <el:ElText name="status" text="Activate Primary or close the removable tag." />
+    </ScrollView>
+</UXML>

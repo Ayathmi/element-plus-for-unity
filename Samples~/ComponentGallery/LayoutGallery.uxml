@@ -1,0 +1,28 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Template name="Container" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Container.uxml" />
+    <Template name="Row" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Row.uxml" />
+    <Template name="Space" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Space.uxml" />
+    <Template name="Divider" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Divider.uxml" />
+    <Template name="Splitter" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Splitter.uxml" />
+    <Template name="Anchor" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Anchor.uxml" />
+    <Template name="Affix" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Affix.uxml" />
+    <Template name="Backtop" src="/Packages/com.thewintering.element-plus/Runtime/UXML/Backtop.uxml" />
+    <Style src="./ComponentGallery.uss" />
+    <Style src="/Packages/com.thewintering.element-plus/Runtime/Styles/Layout.uss" />
+    <ScrollView class="gallery">
+        <Label class="gallery__title" text="Layout and scrolling" />
+        <Instance template="Container" />
+        <Instance template="Row" />
+        <Instance template="Space" />
+        <Instance template="Divider" />
+        <Instance template="Splitter" />
+        <Instance template="Anchor" />
+        <el:ElScrollbar name="anchor-scroll" style="height: 160px;">
+            <el:ElText name="overview" text="Overview" style="height: 78px;" />
+            <Instance template="Affix" />
+            <el:ElText text="Scroll or use the anchor link" style="height: 138px;" />
+            <el:ElText name="details" text="Details" style="height: 138px;" />
+        </el:ElScrollbar>
+        <Instance template="Backtop" />
+    </ScrollView>
+</UXML>

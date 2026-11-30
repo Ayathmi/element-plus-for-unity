@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElAside name="aside" width="116">
+        <el:ElText text="Aside" />
+      </el:ElAside>
+</UXML>

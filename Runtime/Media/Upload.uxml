@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Media.uss" />
+    <el:ElUpload name="control" select-text="Select files" upload-text="Upload" multiple="true" />
+</ui:UXML>

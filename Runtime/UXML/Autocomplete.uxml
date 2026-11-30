@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElAutocomplete name="autocomplete" hint="Search by name" suggestions="Beijing,Chengdu,Hangzhou,Shanghai" />
+</UXML>

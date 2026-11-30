@@ -1,0 +1,32 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="/Packages/com.thewintering.element-plus/Runtime/Media/Media.uss" />
+    <ui:Style src="./OverlayGallery.uss" />
+    <ui:ScrollView class="overlay-gallery">
+        <ui:Label class="overlay-gallery__heading" text="Overlays and media" />
+        <ui:VisualElement class="overlay-gallery__actions">
+            <el:ElButton name="show-dialog" text="Dialog" tone="Primary" />
+            <el:ElButton name="show-drawer" text="Drawer" />
+            <el:ElButton name="show-confirm" text="Confirmation" />
+            <el:ElButton name="show-prompt" text="Prompt" />
+        </ui:VisualElement>
+        <ui:VisualElement class="overlay-gallery__actions">
+            <el:ElPopover trigger-text="Popover" title="Anchored panel" text="Click outside to dismiss." />
+            <el:ElTooltip trigger-text="Tooltip" text="Displayed by pointer hover or keyboard focus." />
+            <el:ElPopconfirm name="popconfirm" trigger-text="Popconfirm" text="Apply this change?" />
+            <el:ElButton name="directive-anchor" text="Attached popover" />
+            <el:ElButton name="popper-anchor" text="Low-level popper" />
+            <el:ElPopper anchor-name="popper-anchor" trigger="Click"><ui:Label text="Existing anchor with custom content" /></el:ElPopper>
+        </ui:VisualElement>
+        <ui:VisualElement class="overlay-gallery__actions">
+            <el:ElButton name="show-message" text="Message" />
+            <el:ElButton name="show-notification" text="Notification" />
+            <el:ElButton name="show-loading" text="Loading" />
+        </ui:VisualElement>
+        <ui:VisualElement name="loading-target" class="overlay-gallery__target">
+            <ui:Label text="Target for the loading mask" />
+        </ui:VisualElement>
+        <ui:Label name="result" class="overlay-gallery__result" />
+        <el:ElImage name="preview" class="overlay-gallery__preview" alternative-text="Preview color samples" preview-enabled="true" />
+        <el:ElUpload name="upload" select-text="Choose demo file" upload-text="Simulate upload" accept="text/plain" />
+    </ui:ScrollView>
+</ui:UXML>

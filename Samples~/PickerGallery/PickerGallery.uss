@@ -1,0 +1,11 @@
+.picker-gallery {
+    flex-grow: 1;
+    padding: 18px;
+    color: #303133;
+    background-color: #f5f7fa;
+}
+
+.picker-gallery__heading {
+    margin: 12px 0 6px 0;
+    font-size: 18px;
+}

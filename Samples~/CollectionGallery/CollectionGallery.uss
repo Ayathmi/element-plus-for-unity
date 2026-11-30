@@ -1,0 +1,11 @@
+.collection-gallery {
+    flex-grow: 1;
+    padding: 16px;
+    background-color: #f5f7fa;
+}
+
+.collection-gallery__heading {
+    margin: 12px 0 6px 0;
+    color: #303133;
+    font-size: 18px;
+}

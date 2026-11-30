@@ -1,0 +1,12 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Selections.uss" />
+    <el:ElTreeSelect name="tree-select" placeholder="Choose a district">
+        <el:ElOptionGroup title="North">
+          <el:ElOption text="Central" option-value="central" />
+          <el:ElOption text="West" option-value="west" />
+        </el:ElOptionGroup>
+        <el:ElOptionGroup title="South">
+          <el:ElOption text="Market" option-value="market" />
+        </el:ElOptionGroup>
+      </el:ElTreeSelect>
+</UXML>

@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElFooter name="footer" height="32">
+        <el:ElText text="Footer" />
+      </el:ElFooter>
+</UXML>

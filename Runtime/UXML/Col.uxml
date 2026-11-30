@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElCol name="col" span="12">
+        <el:ElText text="12 units" />
+      </el:ElCol>
+</UXML>

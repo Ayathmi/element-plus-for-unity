@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/ElementPlus.uss" />
+    <el:ElTag name="tag" text="Tag" />
+</UXML>

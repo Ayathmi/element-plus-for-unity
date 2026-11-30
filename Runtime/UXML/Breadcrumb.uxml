@@ -1,0 +1,8 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElBreadcrumb name="breadcrumb" separator="›">
+        <el:ElBreadcrumbItem text="Home" />
+        <el:ElBreadcrumbItem text="Design" />
+        <el:ElBreadcrumbItem text="Components" />
+      </el:ElBreadcrumb>
+</UXML>

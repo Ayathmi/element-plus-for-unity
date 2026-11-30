@@ -1,0 +1,12 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Selections.uss" />
+    <el:ElCascaderPanel name="cascader-panel">
+        <el:ElOptionGroup title="North" option-value="north">
+          <el:ElOption text="Central" option-value="central" />
+          <el:ElOption text="West" option-value="west" />
+        </el:ElOptionGroup>
+        <el:ElOptionGroup title="South" option-value="south">
+          <el:ElOption text="Market" option-value="market" />
+        </el:ElOptionGroup>
+      </el:ElCascaderPanel>
+</UXML>

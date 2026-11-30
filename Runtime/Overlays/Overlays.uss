@@ -1,0 +1,244 @@
+@import url("../Styles/ElementPlus.uss");
+
+.el-overlay--masked {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.el-dialog {
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 56px;
+}
+
+.el-dialog--centered {
+    justify-content: center;
+    padding-top: 0;
+}
+
+.el-dialog__frame {
+    background-color: var(--el-bg-color, #ffffff);
+    color: var(--el-text-color-primary, #303133);
+    width: 50%;
+    min-width: 240px;
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.el-dialog__header,
+.el-dialog__footer,
+.el-popconfirm__actions {
+    flex-direction: row;
+    align-items: center;
+}
+
+.el-dialog__header {
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.el-dialog__title,
+.el-popover__title,
+.el-message__caption {
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: var(--el-text-color-primary, #303133);
+    white-space: normal;
+    flex-shrink: 1;
+}
+
+.el-dialog__body {
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.el-dialog__footer,
+.el-popconfirm__actions {
+    justify-content: flex-end;
+}
+
+.el-dialog__footer > .el-button,
+.el-popconfirm__actions > .el-button {
+    margin-left: 8px;
+    margin-top: 12px;
+}
+
+.el-dialog__close,
+.el-message__close {
+    padding: 0;
+    width: 30px;
+    min-width: 30px;
+    height: 28px;
+    font-size: 18px;
+}
+
+.el-drawer {
+    padding-top: 0;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.el-drawer__resize {
+    position: absolute;
+    background-color: rgba(64, 158, 255, 0.2);
+}
+
+.el-drawer--left { align-items: flex-start; }
+.el-drawer--right { align-items: flex-end; }
+.el-drawer--bottom { justify-content: flex-end; }
+
+.el-drawer .el-dialog__frame {
+    min-width: 0;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 0;
+}
+
+.el-drawer .el-dialog__body {
+    flex-grow: 1;
+}
+
+.el-drawer--left .el-drawer__resize,
+.el-drawer--right .el-drawer__resize {
+    width: 7px;
+    top: 0;
+    bottom: 0;
+}
+
+.el-drawer--top .el-drawer__resize,
+.el-drawer--bottom .el-drawer__resize {
+    height: 7px;
+    left: 0;
+    right: 0;
+}
+
+.el-drawer--left .el-drawer__resize { right: 0; }
+.el-drawer--right .el-drawer__resize { left: 0; }
+.el-drawer--top .el-drawer__resize { bottom: 0; }
+.el-drawer--bottom .el-drawer__resize { top: 0; }
+
+.el-popover {
+    align-self: flex-start;
+}
+
+.el-popover__surface {
+    min-width: 150px;
+    padding: 12px;
+    border-width: 1px;
+    border-color: var(--el-border-color, #e4e7ed);
+    border-radius: 4px;
+    background-color: var(--el-bg-color, #ffffff);
+    color: var(--el-text-color-regular, #606266);
+}
+
+.el-popover__title {
+    margin-bottom: 6px;
+}
+
+.el-popover__text,
+.el-message__text,
+.el-message-box__message,
+.el-message-box__error {
+    white-space: normal;
+}
+
+.el-tooltip__surface {
+    min-width: 0;
+    padding: 7px 9px;
+    font-size: 12px;
+}
+
+.el-tooltip__surface--dark {
+    background-color: #303133;
+    border-color: #303133;
+    color: #ffffff;
+}
+
+.el-notice-stack {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+}
+
+.el-notice-stack--top-center { top: 16px; align-items: center; }
+.el-notice-stack--top-right { top: 16px; align-items: flex-end; }
+.el-notice-stack--top-left { top: 16px; align-items: flex-start; }
+.el-notice-stack--bottom-right { bottom: 16px; align-items: flex-end; }
+.el-notice-stack--bottom-left { bottom: 16px; align-items: flex-start; }
+
+.el-message {
+    align-self: flex-start;
+    align-items: center;
+    flex-direction: row;
+    min-width: 170px;
+    max-width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-width: 1px;
+    border-color: var(--el-accent-line, #e9e9eb);
+    border-radius: 4px;
+    background-color: var(--el-accent-soft, #f4f4f5);
+    color: var(--el-accent, #606266);
+}
+
+.el-notice-stack .el-message {
+    align-self: auto;
+}
+
+.el-message__copy {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.el-message__caption {
+    margin-bottom: 4px;
+}
+
+.el-notification {
+    width: 330px;
+    min-width: 0;
+    background-color: var(--el-bg-color, #ffffff);
+    color: var(--el-text-color-regular, #606266);
+    border-color: var(--el-border-color, #e4e7ed);
+    border-radius: 8px;
+    border-left-width: 3px;
+    border-left-color: var(--el-accent, #909399);
+}
+
+.el-message-box .el-dialog__frame {
+    width: 420px;
+}
+
+.el-message-box__message {
+    margin-bottom: 6px;
+}
+
+.el-message-box__error {
+    color: #f56c6c;
+    margin-top: 4px;
+}
+
+.el-loading {
+    align-items: center;
+    justify-content: center;
+    color: #409eff;
+}
+
+.el-loading.el-overlay--masked {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.el-loading__spinner {
+    width: 28px;
+    height: 28px;
+    border-radius: 14px;
+    border-width: 3px;
+    border-color: rgba(64, 158, 255, 0.22);
+    border-left-color: #409eff;
+}
+
+.el-loading__text {
+    margin-top: 8px;
+    color: #409eff;
+}

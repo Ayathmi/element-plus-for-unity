@@ -1,0 +1,7 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElButtonGroup name="button-group">
+        <el:ElButton text="Previous" tone="Primary" />
+        <el:ElButton text="Next" tone="Primary" />
+      </el:ElButtonGroup>
+</UXML>

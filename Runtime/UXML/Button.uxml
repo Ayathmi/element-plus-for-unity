@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/ElementPlus.uss" />
+    <el:ElButton name="button" text="Button" />
+</UXML>

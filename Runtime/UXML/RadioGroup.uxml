@@ -1,0 +1,7 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElRadioGroup name="radio-group" selected-value="first">
+        <el:ElRadioButton text="First" option-value="first" />
+        <el:ElRadioButton text="Second" option-value="second" />
+      </el:ElRadioGroup>
+</UXML>

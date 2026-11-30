@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Overlays.uss" />
+    <el:ElDialog name="control" title="Details" align-center="true"><ui:Label text="Dialog content" /></el:ElDialog>
+</ui:UXML>

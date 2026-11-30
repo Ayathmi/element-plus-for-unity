@@ -1,0 +1,4 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElPagination name="pagination" total="120" page-size="10" current-page="3" jumper="true" page-size-choices="10,20,30" />
+</UXML>

@@ -1,0 +1,19 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElContainer name="container" vertical="true">
+        <el:ElHeader height="32">
+          <el:ElText text="Header" />
+        </el:ElHeader>
+        <el:ElContainer>
+          <el:ElAside width="116">
+            <el:ElText text="Aside" />
+          </el:ElAside>
+          <el:ElMain>
+            <el:ElText text="Main" />
+          </el:ElMain>
+        </el:ElContainer>
+        <el:ElFooter height="32">
+          <el:ElText text="Footer" />
+        </el:ElFooter>
+      </el:ElContainer>
+</UXML>

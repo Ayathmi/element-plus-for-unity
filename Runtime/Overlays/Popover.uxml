@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Overlays.uss" />
+    <el:ElPopover name="control" title="Details" text="Additional information" trigger-text="Open" />
+</ui:UXML>

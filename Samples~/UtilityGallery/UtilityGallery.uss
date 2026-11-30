@@ -1,0 +1,37 @@
+.utility-gallery {
+    padding: 24px;
+}
+
+.utility-gallery__heading {
+    font-size: 22px;
+    margin-top: 14px;
+    margin-bottom: 12px;
+}
+
+.utility-gallery__content {
+    min-height: 320px;
+    padding: 28px;
+    border-width: 1px;
+    border-color: #dcdfe6;
+    border-radius: 6px;
+}
+
+.utility-gallery__content > .el-button {
+    margin-bottom: 18px;
+}
+
+.utility-gallery__slide {
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    color: #303133;
+    font-size: 18px;
+}
+
+.utility-gallery__slide--one {
+    background-color: #c6e2ff;
+}
+
+.utility-gallery__slide--two {
+    background-color: #d9ecff;
+}

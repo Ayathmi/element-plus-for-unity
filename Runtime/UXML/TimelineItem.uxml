@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElTimelineItem name="timeline-item" timestamp="2026-01-01">
+        <el:ElText text="Milestone" />
+      </el:ElTimelineItem>
+</UXML>

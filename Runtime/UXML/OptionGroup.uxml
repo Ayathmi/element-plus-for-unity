@@ -1,0 +1,7 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Selections.uss" />
+    <el:ElOptionGroup name="option-group" title="Stations">
+        <el:ElOption text="Central" option-value="central" />
+        <el:ElOption text="West" option-value="west" />
+      </el:ElOptionGroup>
+</UXML>

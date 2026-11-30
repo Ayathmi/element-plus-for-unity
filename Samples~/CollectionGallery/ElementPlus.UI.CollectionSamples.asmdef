@@ -1,0 +1,6 @@
+{
+    "name": "ElementPlus.UI.CollectionSamples",
+    "rootNamespace": "ElementPlus.UI.Samples",
+    "references": ["ElementPlus.UI"],
+    "autoReferenced": false
+}

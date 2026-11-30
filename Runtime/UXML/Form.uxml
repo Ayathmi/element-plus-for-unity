@@ -1,0 +1,13 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElForm name="form">
+        <el:ElFormItem field-name="name" caption="Name" required="true">
+          <el:ElInput hint="Required name" clearable="true" />
+        </el:ElFormItem>
+        <el:ElFormItem field-name="quantity" caption="Quantity">
+          <el:ElInputNumber minimum="1" maximum="10" value="3" />
+        </el:ElFormItem>
+        <el:ElButton name="submit-form" text="Submit" tone="Primary" />
+        <el:ElText name="form-status" />
+      </el:ElForm>
+</UXML>

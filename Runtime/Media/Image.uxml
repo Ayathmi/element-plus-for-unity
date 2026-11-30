@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Media.uss" />
+    <el:ElImage name="control" alternative-text="Image placeholder" />
+</ui:UXML>

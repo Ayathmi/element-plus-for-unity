@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElTabPane name="tab-pane" key="overview" caption="Overview">
+        <el:ElText text="Panel content" />
+      </el:ElTabPane>
+</UXML>

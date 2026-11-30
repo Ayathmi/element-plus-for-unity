@@ -1,0 +1,82 @@
+@import url("Forms.uss");
+@import url("Navigation.uss");
+
+.el-select {
+    min-width: 124px;
+}
+
+.el-select__header, .el-cascader-panel__columns, .el-cascader-panel__row {
+    flex-direction: row;
+}
+
+.el-select__trigger {
+    align-self: stretch;
+    flex-grow: 1;
+    overflow: hidden;
+    -unity-text-align: middle-left;
+    text-overflow: ellipsis;
+}
+
+.el-select__clear {
+    min-width: 28px;
+    margin: 0 0 0 3px;
+    padding: 0 4px;
+    border-color: #dcdfe6;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #606266;
+}
+
+.el-select__popup {
+    margin-top: 3px;
+    padding: 4px;
+    border-width: 1px;
+    border-color: #e4e7ed;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.el-select__list, .el-select__virtual-list {
+    max-height: 196px;
+}
+
+.el-option-group__title, .el-select__empty {
+    margin: 4px 8px;
+    color: #909399;
+    font-size: 12px;
+}
+
+.el-option-group__choices {
+    padding-left: 8px;
+}
+
+.el-select__option {
+    min-height: 28px;
+    margin: 0;
+    padding: 4px 8px;
+    border-width: 0;
+    background-color: #ffffff;
+    color: #606266;
+    -unity-text-align: middle-left;
+}
+
+.el-select__option--highlighted, .el-select__option:hover, .el-select__option:focus {
+    background-color: #f5f7fa;
+}
+
+.el-select__option--selected {
+    color: #409eff;
+    -unity-font-style: bold;
+}
+
+.el-cascader-panel__column {
+    min-width: 112px;
+    max-width: 164px;
+    max-height: 210px;
+    border-right-width: 1px;
+    border-right-color: #ebeef5;
+}
+
+.el-cascader-panel__row > .el-select__option {
+    flex-grow: 1;
+}

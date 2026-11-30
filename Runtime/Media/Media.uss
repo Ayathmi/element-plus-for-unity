@@ -1,0 +1,110 @@
+@import url("../Overlays/Overlays.uss");
+
+.el-image {
+    position: relative;
+    min-height: 84px;
+    min-width: 120px;
+    background-color: var(--el-fill-color-light, #f5f7fa);
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.el-image__texture {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.el-image__status {
+    color: var(--el-text-color-secondary, #909399);
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+.el-image--preview:focus {
+    border-width: 1px;
+    border-color: #409eff;
+}
+
+.el-image-viewer .el-dialog__frame {
+    width: 92%;
+    max-width: 960px;
+    height: 88%;
+    background-color: #17191d;
+    color: #ffffff;
+}
+
+.el-image-viewer .el-dialog__title,
+.el-image-viewer .el-dialog__close {
+    color: #ffffff;
+}
+
+.el-image-viewer .el-dialog__body {
+    flex-grow: 1;
+}
+
+.el-image-viewer .el-dialog__footer {
+    flex-wrap: wrap;
+}
+
+.el-image-viewer__viewport {
+    flex-grow: 1;
+    overflow: hidden;
+    background-color: #111318;
+}
+
+.el-image-viewer__image {
+    flex-grow: 1;
+}
+
+.el-image-viewer__progress {
+    margin-top: 12px;
+    margin-right: 8px;
+    color: #ffffff;
+}
+
+.el-upload__actions,
+.el-upload__row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.el-upload__actions {
+    flex-wrap: wrap;
+}
+
+.el-upload__actions > .el-button {
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+
+.el-upload__row {
+    padding: 6px 8px;
+    margin-top: 4px;
+    border-radius: 4px;
+    background-color: var(--el-fill-color-light, #f5f7fa);
+}
+
+.el-upload__copy {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.el-upload__name,
+.el-upload__state,
+.el-upload__status {
+    white-space: normal;
+}
+
+.el-upload__state,
+.el-upload__status {
+    color: var(--el-text-color-secondary, #909399);
+    margin-top: 2px;
+}
+
+.el-upload__progress {
+    margin-top: 4px;
+}

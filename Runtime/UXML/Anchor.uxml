@@ -1,0 +1,7 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElAnchor name="anchor" scroll-view-name="anchor-scroll" active-target="overview">
+        <el:ElAnchorLink text="Overview" target-name="overview" />
+        <el:ElAnchorLink text="Details" target-name="details" />
+      </el:ElAnchor>
+</UXML>

@@ -1,0 +1,8 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Forms.uss" />
+    <el:ElCheckboxGroup name="checkbox-group" maximum="2">
+        <el:ElCheckbox text="First" option-value="first" value="true" />
+        <el:ElCheckbox text="Second" option-value="second" />
+        <el:ElCheckbox text="Third" option-value="third" />
+      </el:ElCheckboxGroup>
+</UXML>

@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Media.uss" />
+    <el:ElImageViewer name="control" title="Image viewer" show-progress="true" />
+</ui:UXML>

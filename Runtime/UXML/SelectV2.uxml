@@ -1,0 +1,11 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Selections.uss" />
+    <el:ElSelectV2 name="select-v2" placeholder="Choose stations" multiple="true"
+                     filterable="true" clearable="true" selection="central,west">
+        <el:ElOptionGroup title="Stations">
+          <el:ElOption text="Central" option-value="central" />
+          <el:ElOption text="West" option-value="west" />
+          <el:ElOption text="North" option-value="north" />
+        </el:ElOptionGroup>
+      </el:ElSelectV2>
+</UXML>

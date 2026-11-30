@@ -1,0 +1,11 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElTabs name="tabs" active-key="overview">
+        <el:ElTabPane key="overview" caption="Overview">
+          <el:ElText text="Overview" />
+        </el:ElTabPane>
+        <el:ElTabPane key="activity" caption="Activity">
+          <el:ElText text="Recent activity" />
+        </el:ElTabPane>
+      </el:ElTabs>
+</UXML>

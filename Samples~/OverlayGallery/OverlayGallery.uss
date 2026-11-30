@@ -1,0 +1,43 @@
+.overlay-gallery {
+    flex-grow: 1;
+    background-color: #ffffff;
+    color: #303133;
+    padding: 18px;
+}
+
+.overlay-gallery__heading {
+    font-size: 20px;
+    -unity-font-style: bold;
+    margin-bottom: 16px;
+}
+
+.overlay-gallery__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.overlay-gallery__actions > .el-button,
+.overlay-gallery__actions > .el-popover {
+    margin-right: 8px;
+    margin-bottom: 4px;
+}
+
+.overlay-gallery__target {
+    min-height: 80px;
+    padding: 12px;
+    background-color: #f5f7fa;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.overlay-gallery__result {
+    min-height: 20px;
+    margin-bottom: 12px;
+}
+
+.overlay-gallery__preview {
+    height: 135px;
+    width: 180px;
+    margin-bottom: 16px;
+}

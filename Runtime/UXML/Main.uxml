@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElMain name="main">
+        <el:ElText text="Main" />
+      </el:ElMain>
+</UXML>

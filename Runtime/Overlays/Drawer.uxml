@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <ui:Style src="./Overlays.uss" />
+    <el:ElDrawer name="control" title="Details" direction="Right" resizable="true"><ui:Label text="Drawer content" /></el:ElDrawer>
+</ui:UXML>

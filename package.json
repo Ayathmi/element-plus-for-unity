@@ -1,0 +1,35 @@
+{
+  "name": "com.thewintering.element-plus",
+  "version": "0.1.0-preview.2",
+  "displayName": "Element Plus for Unity",
+  "description": "A native UI Toolkit port of the Element Plus component library.",
+  "unity": "7000.0",
+  "license": "MIT",
+  "samples": [
+    {
+      "displayName": "Component Gallery",
+      "description": "A UI Toolkit preview of the ported controls and their states.",
+      "path": "Samples~/ComponentGallery"
+    },
+    {
+      "displayName": "Picker Gallery",
+      "description": "A UI Toolkit preview of the date, time, and color controls.",
+      "path": "Samples~/PickerGallery"
+    },
+    {
+      "displayName": "Collection Gallery",
+      "description": "Table, tree, transfer, and list examples with data sources.",
+      "path": "Samples~/CollectionGallery"
+    },
+    {
+      "displayName": "Overlay Gallery",
+      "description": "Dialog, overlay, popover, feedback, and media examples.",
+      "path": "Samples~/OverlayGallery"
+    },
+    {
+      "displayName": "Utility Gallery",
+      "description": "A UI Toolkit preview of the interactive tour, watermark, accordion, and carousel.",
+      "path": "Samples~/UtilityGallery"
+    }
+  ]
+}

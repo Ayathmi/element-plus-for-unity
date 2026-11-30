@@ -1,0 +1,221 @@
+@import url("General.uss");
+
+.el-input {
+    min-height: 32px;
+    margin: 0;
+    flex-grow: 1;
+    flex-direction: row;
+}
+
+.el-input .unity-base-text-field__input, .el-input-number__field .unity-base-text-field__input,
+.el-input-tag__entry .unity-base-text-field__input, .el-input-otp__cell .unity-base-text-field__input {
+    min-height: 28px;
+    padding: 3px 8px;
+    border-width: 1px;
+    border-color: #dcdfe6;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #606266;
+}
+
+.el-input .unity-base-text-field__input:focus, .el-input-number__field .unity-base-text-field__input:focus,
+.el-input-tag__entry .unity-base-text-field__input:focus, .el-input-otp__cell .unity-base-text-field__input:focus {
+    border-color: #409eff;
+}
+
+.el-input__clear, .el-input-number__control {
+    min-width: 28px;
+    margin: 0 0 0 3px;
+    padding: 2px 6px;
+    border-width: 1px;
+    border-color: #dcdfe6;
+    border-radius: 4px;
+    background-color: #f5f7fa;
+    color: #606266;
+}
+
+.el-input__clear:hover, .el-input-number__control:hover {
+    color: #409eff;
+}
+
+.el-input-number, .el-input-otp, .el-input-tag, .el-input-tag__items,
+.el-checkbox-group, .el-rate {
+    align-items: center;
+    flex-direction: row;
+}
+
+.el-input-number__field, .el-input-tag__entry {
+    min-width: 54px;
+    flex-grow: 1;
+    margin: 0 3px;
+}
+
+.el-input-otp__cell {
+    width: 34px;
+    min-width: 34px;
+    margin: 0 4px 0 0;
+}
+
+.el-input-otp__cell .unity-base-text-field__input {
+    -unity-text-align: middle-center;
+}
+
+.el-input-tag, .el-input-tag__items, .el-checkbox-group {
+    flex-wrap: wrap;
+}
+
+.el-input-tag {
+    padding: 2px 4px;
+    border-width: 1px;
+    border-color: #dcdfe6;
+    border-radius: 4px;
+}
+
+.el-input-tag__items .el-tag {
+    margin: 0 4px 3px 0;
+}
+
+.el-autocomplete__suggestions {
+    max-height: 148px;
+    border-width: 1px;
+    border-color: #e4e7ed;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.el-autocomplete__option {
+    min-height: 28px;
+    margin: 0;
+    padding: 4px 9px;
+    border-width: 0;
+    background-color: #ffffff;
+    color: #606266;
+    -unity-text-align: middle-left;
+}
+
+.el-autocomplete__option--active, .el-autocomplete__option:hover, .el-autocomplete__option:focus {
+    background-color: #ecf5ff;
+    color: #337ecc;
+}
+
+.el-checkbox, .el-radio {
+    align-self: flex-start;
+    margin: 0 10px 0 0;
+    color: #606266;
+}
+
+.el-choice-button {
+    min-height: 30px;
+    padding: 6px 10px;
+    border-width: 1px;
+    border-color: #dcdfe6;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.el-choice-button:checked, .el-choice-button:focus {
+    border-color: #409eff;
+    background-color: #ecf5ff;
+    color: #337ecc;
+}
+
+.el-choice-button .unity-toggle__checkmark, .el-choice-button .unity-radio-button__checkmark {
+    display: none;
+}
+
+.el-switch {
+    align-self: flex-start;
+    margin: 0;
+    padding: 2px;
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: 4px;
+}
+
+.el-switch:focus {
+    border-color: #409eff;
+}
+
+.el-switch .unity-toggle__checkmark {
+    width: 38px;
+    height: 20px;
+    margin-right: 6px;
+    padding: 2px;
+    border-width: 0;
+    border-radius: 10px;
+    background-color: #dcdfe6;
+    background-image: none;
+}
+
+.el-switch__knob {
+    align-self: flex-start;
+    width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.el-switch:checked .unity-toggle__checkmark, .el-switch .unity-toggle__input:checked .unity-toggle__checkmark {
+    background-color: #409eff;
+}
+
+.el-switch:checked .el-switch__knob, .el-switch .unity-toggle__input:checked .el-switch__knob {
+    align-self: flex-end;
+}
+
+.el-slider .unity-base-slider__dragger {
+    border-width: 2px;
+    border-color: #409eff;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.el-rate__star {
+    min-width: 25px;
+    min-height: 28px;
+    margin: 0;
+    padding: 0 3px;
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #c0c4cc;
+    font-size: 20px;
+}
+
+.el-rate__star--filled {
+    color: #e6a23c;
+}
+
+.el-rate__star:focus {
+    border-color: #409eff;
+}
+
+.el-form-item {
+    margin: 0 0 10px;
+}
+
+.el-form-item__caption {
+    margin: 0 0 4px;
+    color: #606266;
+}
+
+.el-form-item--required .el-form-item__caption {
+    -unity-font-style: bold;
+}
+
+.el-form-item__error {
+    margin: 3px 0 0;
+    color: #f56c6c;
+    font-size: 12px;
+    white-space: normal;
+}
+
+.el-form-item--invalid .unity-base-text-field__input {
+    border-color: #f56c6c;
+}
+
+.el-config--compact .el-input, .el-config--compact .el-input .unity-base-text-field__input {
+    min-height: 24px;
+    font-size: 12px;
+}

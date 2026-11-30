@@ -1,0 +1,8 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Navigation.uss" />
+    <el:ElSteps name="steps" active-index="1">
+        <el:ElStep title="Plan" description="Define the work" />
+        <el:ElStep title="Build" description="Complete the work" />
+        <el:ElStep title="Review" description="Check the result" />
+      </el:ElSteps>
+</UXML>

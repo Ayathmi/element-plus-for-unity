@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/Layout.uss" />
+    <el:ElSplitterPanel name="splitter-panel" minimum-size="66">
+        <el:ElText text="Pane content" />
+      </el:ElSplitterPanel>
+</UXML>

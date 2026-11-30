@@ -1,0 +1,6 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:el="ElementPlus.UI">
+    <Style src="../Styles/General.uss" />
+    <el:ElBadge name="badge" count="24" max="9">
+        <el:ElButton text="Items" />
+      </el:ElBadge>
+</UXML>
